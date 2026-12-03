@@ -1,0 +1,14 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  color: #222;
+  background: #fff;
+}
+header h1 { margin-bottom: 0.2rem; }
+.disclaimer { font-size: 0.9rem; color: #555; }
+nav { margin: 1.5rem 0; }
+nav a { margin-right: 1.2rem; text-decoration: none; color: #0066cc; }
+nav a:hover { text-decoration: underline; }
